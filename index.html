@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CCSP Prep Agent</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <nav class="sidebar">
+      <div class="brand">CCSP Prep Agent<small>30-day sprint companion</small></div>
+      <div class="nav-group" id="sidebar-nav">
+        <a class="nav-item" data-route="home" href="#home">🏠&nbsp; Home</a>
+        <a class="nav-item" data-route="flashcards" href="#flashcards">🗂️&nbsp; Flashcards</a>
+        <a class="nav-item" data-route="exam-setup" href="#exam-setup">📝&nbsp; Practice Exam</a>
+        <a class="nav-item" data-route="dashboard" href="#dashboard">📊&nbsp; Dashboard</a>
+        <a class="nav-item" data-route="mistakes" href="#mistakes">🔁&nbsp; Mistake Review</a>
+      </div>
+      <div class="sprint-box" id="sprint-box"></div>
+    </nav>
+    <main class="main" id="main"></main>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
